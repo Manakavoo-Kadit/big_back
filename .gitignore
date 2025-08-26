@@ -12,7 +12,6 @@ wheels/
 employee_data.csv
 practise.doc
 uv.lock
-.env
 
 .python-version
 
@@ -24,3 +23,5 @@ test.py
 
 
 
+config.bat
+node_modules
